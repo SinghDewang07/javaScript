@@ -1,0 +1,15 @@
+// Reassignment,   redeclaration
+
+var a    // It's called declaration
+a= 12;   // It is called Initialization
+
+a = 32;  // This is called Reassignment means giving the value to the variable.
+
+
+
+
+var b = 233;  // Redeclaration is only possible with var if u use let u get an error
+var b = 23;
+console.log(b);
+
+
